@@ -113,7 +113,7 @@ This platform replaces the previous paper-based and web-based assessment system,
 
 ```bash
 # Clone the repository
-git clone https://github.com/Abdelrhman-Rayis/MDTP.git
+git clone https://github.com/al-rayis/MDTP.git
 cd MDTP
 
 # Install dependencies
